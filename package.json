@@ -1,0 +1,54 @@
+{
+  "name": "@reneturcios/use-persisted-state",
+  "version": "0.1.0",
+  "description": "React useState persisted to localStorage with cross-tab sync, SSR-safe init, and a versioned envelope so schema changes migrate instead of corrupting. Zero runtime dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Rene Turcios",
+  "homepage": "https://github.com/CloudCorpRecords/use-persisted-state",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CloudCorpRecords/use-persisted-state.git"
+  },
+  "bugs": "https://github.com/CloudCorpRecords/use-persisted-state/issues",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./react": {
+      "types": "./src/react.d.ts",
+      "default": "./src/react.js"
+    }
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "react",
+    "localstorage",
+    "persisted-state",
+    "use-state",
+    "cross-tab",
+    "migration"
+  ],
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
